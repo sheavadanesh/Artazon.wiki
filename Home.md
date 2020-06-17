@@ -1,1 +1,1 @@
-Welcome to the Amazing wiki!
+Welcome to the Catazon wiki!
