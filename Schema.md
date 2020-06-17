@@ -31,8 +31,8 @@
 | **column name**    | **data type**     | **details**   |
 | --------------- |:-------------:| -----------------------:|
 | `id`              | integer       |not null, primary key    |
-| `body`        | string        ||
 | `rating`          | integer        |not null|
+| `body`        | string        ||
 | `user_id`          | integer        |not null, indexed, foreign key|
 | `item_id`          | integer        |not null, indexed, foreign key|
 | `created_at`      | datetime      |not null |
