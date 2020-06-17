@@ -31,6 +31,7 @@
 | --------------- |:-------------:| -----------------------:|
 | `id`              | integer       |not null, primary key    |
 | `body`        | string        |not null|
+| `rating`          | integer        |not null|
 | `user_id`          | integer        |not null, indexed, foreign key|
 | `item_id`          | integer        |not null, indexed, foreign key|
 | `created_at`      | datetime      |not null |
