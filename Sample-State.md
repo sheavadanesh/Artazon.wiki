@@ -79,9 +79,12 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username/password"],
+    rating: ["Review needs a rating."],
+    titleForm: ["Title cannot be left blank."],
+    descriptionForm: ["Description cannot be left blank."],
+    priceMinimum: ["Item must have a price equal to or greater than $00.01."],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 10 }
 }
 ```
