@@ -20,6 +20,7 @@
 | `title`| string        |not null|
 | `description`| string        |not null|
 | `style`| string        |not null|
+| `type`| string        |not null|
 | `price`| float        |not null|
 | `seller_id` | integer        |not null, indexed, foreign key|
 | `created_at`      | datetime      |not null                 |
