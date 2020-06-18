@@ -1,1 +1,1 @@
-Welcome to the Catazon wiki!
+Welcome to the Artazon wiki!
