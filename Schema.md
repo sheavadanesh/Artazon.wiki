@@ -18,6 +18,8 @@
 | --------------- |:-------------:| -----------------------:|
 | `id` | integer       |not null, primary key    |
 | `title`| string        |not null|
+| `artist`| string        |not null|
+| `year`| integer        |not null|
 | `description`| string        |not null|
 | `style`| string        |not null|
 | `type`| string        |not null|
