@@ -17,7 +17,9 @@
       1: {
         id: 1,
         title: "The Persistence of Memory",
-        description: "By Salvador Dali, 1931. Oil on canvas.",
+        artist: "Salvador Dali",
+        year: "1931",
+        description: "Oil on canvas.",
         style: "Surrealism",
         type: "painting",
         price: 550.00,
@@ -26,7 +28,9 @@
       2: {
         id: 2,
         title: "The Mona Lisa",
-        description: "By Leonardo Da Vinci, 1503. Oil on poplar panel.",
+        artist: "Leonardo Da Vinci",
+        year: "1503",
+        description: "Oil on poplar panel.",
         style: "Renaissance",
         type: "painting",
         price: 850.00,
@@ -35,7 +39,9 @@
       3: {
         id: 3,
         title: "Les Demoiselles d'Avignon",
-        description: "By Pablo Picasso, 1907. Oil on canvas.",
+        artist: "Pablo Picasso",
+        year: "1907",
+        description: "Oil on canvas.",
         style: "Cubism",
         type: "painting",
         price: 1,200.00,
