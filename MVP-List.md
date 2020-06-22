@@ -28,7 +28,8 @@ Artazon, an Amazon clone, is an eCommerce application that allows users to brows
 * Users can search for items using keywords that can include the title, style, type or date of the artwork.
 * When letters are being typed in the search bar, the drop down can suggest items that match what is typed.
 
-### 7. User Profile/Account (07/03/2020, 1 day)
+### 7. Production README (07/03/2020, 0.5 days)
+
+### 8. User Profile/Account (07/03/2020, 1 day)
 * Users can view their account information, orders, etc.
 
-### 8. Production README (07/04/2020, 0.5 days)
