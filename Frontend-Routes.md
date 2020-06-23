@@ -19,18 +19,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ShoppingCartComponent`
     * `ProductIndex`
       * `ProductIndexItem`
-* `/items/new`
-  * `ItemForm`
 * `/items/:itemId`
   * `ItemShow`
-* `/items/:itemId/edit`
-  * `ItemForm`
-* `/reviews/new`
-  * `ReviewForm`
-* `/reviews/:reviewId`
-  * `ReviewShow`
 * `/reviews/:reviewId/edit`
   * `ReviewForm`
-* `/shopping_carts/:shoppingCartId`
-  * `ShoppingCartShow`
+* `/carts/:cartId`
+  * `CartShow`
 
