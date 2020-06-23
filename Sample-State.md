@@ -23,7 +23,6 @@
         style: "Surrealism",
         type: "painting",
         price: 550.00,
-        sellerId: 10,
       },
       2: {
         id: 2,
@@ -34,7 +33,6 @@
         style: "Renaissance",
         type: "painting",
         price: 850.00,
-        sellerId: 10,
       },
       3: {
         id: 3,
@@ -45,7 +43,6 @@
         style: "Cubism",
         type: "painting",
         price: 1,200.00,
-        sellerId: 11,
       },
     },
     reviews: {
@@ -53,34 +50,46 @@
         id: 4,
         rating: 5,
         body: "A truly inspiring piece.",
-        user_id: 11,
-        item_id: 1,       
+        userId: 11,
+        itemId: 1,       
       },
       5: {
         id: 5,
         rating: 4,
         body: "Very beautiful, hung it on my wall. However, the paint was chipped off on the corner a little.",
-        user_id: 11,
-        item_id: 2,
+        userId: 11,
+        itemId: 2,
       },
       6: {
         id: 6,
         rating: 3,
         body: "Beautiful in theory, but way too overpriced. Would not buy again.",
-        user_id: 10,
-        item_id: 3,
+        userId: 10,
+        itemId: 3,
       },
     },
-    shopping_cart: {
+    carts: {
       20: {
         id: 20,
-        user_id: 10,
-        item_id: 3,
+        userId: 10,
       },
       22: {
         id: 22,
-        user_id: 11,
-        item_id: 1,
+        userId: 11,
+      },
+    },
+    cartItems: {
+      1: {
+        id: 1,
+        itemId: 1,
+        cartId: 20,
+        quantity: 2,
+      },
+      2: {
+        id: 2,
+        itemId: 2,
+        cartId: 20,
+        quantity: 1,
       },
     },
   },
