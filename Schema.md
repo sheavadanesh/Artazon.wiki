@@ -44,14 +44,25 @@
 * `item_id` references `items`
 * index on `[:user_id, :item_id], unique: true`
 
-## `shopping cart`
+## `carts`
 | **column name**    | **data type**     | **details**     |
 | --------------- |:-------------:| -----------------------:|
 | `id` | integer       |not null, primary key    |
 | `user_id`| integer  |not null, indexed, foreign key|
-| `item_id`| integer     |not null, indexed, foreign key|
 | `created_at`      | datetime      |not null                 |
 | `updated_at`      | datetime      |not null |
 * `user_id` references `users`
+* index on `:user_id, unique: true`
+
+## `cart_items`
+| **column name**    | **data type**     | **details**     |
+| --------------- |:-------------:| -----------------------:|
+| `id` | integer       |not null, primary key    |
+| `quantity`| integer  |not null|
+| `item_id`| integer  |not null, indexed, foreign key|
+| `cart_id`| integer  |not null, indexed, foreign key|
+| `created_at`      | datetime      |not null              |
+| `updated_at`      | datetime      |not null |
 * `item_id` references `items`
-* index on `[:user_id, :item_id], unique: true`
+* `cart_id` references `cart`
+* index on `[:item_id, :cart_id], unique: true`
