@@ -17,8 +17,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/users/:userId`
   * `ProfileComponent`
   * `ShoppingCartComponent`
-  * `ProductIndex`
-    * `ProductIndexItem`
+    * `ProductIndex`
+      * `ProductIndexItem`
 * `/items/new`
   * `ItemForm`
 * `/items/:itemId`
