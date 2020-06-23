@@ -24,11 +24,8 @@
 | `style`| string        |not null|
 | `type`| string        |not null|
 | `price`| float        |not null|
-| `seller_id` | integer        |not null, indexed, foreign key|
 | `created_at`      | datetime      |not null                 |
 | `updated_at`      | datetime      |not null |
-* `seller_id` references `users`
-* index on `seller_id, unique: true`
 
 ## `reviews`
 | **column name**    | **data type**     | **details**   |
