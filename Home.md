@@ -2,7 +2,7 @@ Welcome to the Artazon wiki!
 
 # Artazon Design Documents
 
-[Artazon Live](artazon.herokuapp.com/#/)
+[Artazon Live](http://artazon.herokuapp.com/#/)
 * [MVP List](https://github.com/sheavadanesh/Artazon/wiki/MVP-List)
 * [Schema](https://github.com/sheavadanesh/Artazon/wiki/Schema)
 * [Sample State](https://github.com/sheavadanesh/Artazon/wiki/Sample-State)
