@@ -11,7 +11,6 @@ Artazon, an Amazon clone, is an eCommerce application that allows users to brows
 * Users can access the main index of items being sold.
 * Users can view items by different categories.
 * Users can select an item to view details.
-* Users can upload their own item to sell.
 
 ### 4. Shopping Cart (06/27/2020, 2 days)
 * Users can add/remove items to their shopping cart.
@@ -20,7 +19,6 @@ Artazon, an Amazon clone, is an eCommerce application that allows users to brows
 
 ### 5. Ratings/Reviews (06/29/2020, 2 days)
 * Users can rate and review items.
-* Users cannot rate/review their own items.
 * Items can have multiple reviews by different users.
 * Users can delete/edit reviews of their own but not those of other users.
 
